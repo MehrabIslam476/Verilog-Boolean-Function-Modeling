@@ -25,24 +25,6 @@ A comprehensive digital VLSI project designing, simplifying, and verifying the 4
 Given the minterm set:
 $$F(A,B,C,D) = \sum m(0, 2, 4, 9)$$
 
-### Truth Table (Minterms where $F = 1$)
-| $A$ | $B$ | $C$ | $D$ | Minterm | $F$ |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 0 | 0 | 0 | 0 | $m_0$ | **1** |
-| 0 | 0 | 1 | 0 | $m_2$ | **1** |
-| 0 | 1 | 0 | 0 | $m_4$ | **1** |
-| 1 | 0 | 0 | 1 | $m_9$ | **1** |
-| \multicolumn{4}{|c|}{All other 12 input combinations} | $m_x$ | **0** |
-
-### 4-Variable Karnaugh Map (K-Map)
-```text
-  AB \ CD |  00   01   11   10  
- -------------------------------
-    00    |  [1]   0    0   [1]   --> Group 1 (m0, m2): A'B'D'
-    01    |  [1]   0    0    0    --> Group 2 (m0, m4): A'C'D'
-    11    |   0    0    0    0  
-    10    |   0   [1]   0    0    --> Group 3 (m9): AB'C'D
-```
 
 **Minimized Sum of Products (SOP):**
 $$F = \overline{A}\,\overline{B}\,\overline{D} + \overline{A}\,\overline{C}\,\overline{D} + A\,\overline{B}\,\overline{C}\,D$$
