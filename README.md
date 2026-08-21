@@ -239,5 +239,5 @@ gtkwave dump.vcd
 
 ## Academic Context & Attribution
 - **Name:** Mehrab Islam
-- **Course:** ECE 4102: VLSI Design & Nanotechnology Laboratory [cite: 21]
-- **Institution:** Department of Electronics and Communication Engineering (ECE), Khulna University of Engineering & Technology (KUET) [cite: 21]
+- **Course:** ECE 4102: VLSI Design & Nanotechnology Laboratory
+- **Institution:** Department of Electronics and Communication Engineering (ECE), Khulna University of Engineering & Technology (KUET)
